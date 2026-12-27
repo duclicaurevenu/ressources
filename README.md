@@ -1,5 +1,7 @@
 <a href="https://duclicaurevenu.com"><img src="images/accueil.png" alt="Du clic au revenu : ressources" width="100%"></a>
 
+[English](en/README.md)
+
 **Le marketing ne s'arrête pas au clic.** Ici, je partage les fichiers derrière mes Build Logs : recherches, plans, prompts et exemples de code, à copier et à adapter. Chaque dossier va avec un article de [duclicaurevenu.com](https://duclicaurevenu.com).
 
 ## Par Build Log

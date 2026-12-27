@@ -2,9 +2,11 @@
 
 # Préparer son site pour Google et les IA
 
+[English version](../../en/build-logs/preparing-a-website-for-google-and-ai/README.md)
+
 Les fichiers du Build Log « Comment j'ai préparé mon site pour Google et les IA ». L'article raconte ce que j'ai fait. Ici, tu prends ce qu'il te faut pour le refaire.
 
-**L'article arrive bientôt sur [duclicaurevenu.com](https://duclicaurevenu.com/build-logs).**
+**[Lire l'article sur duclicaurevenu.com](https://duclicaurevenu.com/build-logs/preparer-son-site-pour-google-et-les-ia)**
 
 | Si tu veux... | Prends |
 |---|---|

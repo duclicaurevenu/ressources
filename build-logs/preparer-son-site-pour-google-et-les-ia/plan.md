@@ -31,5 +31,5 @@ Fais les étapes dans l’ordre. Si tu traduis avant de corriger, tu corriges de
 ## 4. Régler
 
 - [ ] Les robots de recherche et d'IA peuvent entrer
-- [ ] Une seule adresse affiche le site; les autres y redirigent
-- [ ] Le site est dans Google Search Console et Bing Webmaster Tools
+- [ ] Une seule adresse, en https, affiche le site; http, www et les autres y redirigent
+- [ ] Le site et son plan sont dans Google Search Console et Bing Webmaster Tools
