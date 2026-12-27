@@ -2,7 +2,13 @@
 
 [Français](../README.md)
 
-**Marketing doesn't stop at the click.** This is where I share the files behind my Build Logs: research, plans, prompts and code examples, to copy and adapt. Each folder goes with an article on [duclicaurevenu.com](https://duclicaurevenu.com/en).
+**Marketing doesn't stop at the click.** This is where I share the files behind my guides and Build Logs: research, plans, prompts and code examples, to copy and adapt. Each folder goes with an article on [duclicaurevenu.com](https://duclicaurevenu.com/en).
+
+## By guide
+
+<a href="guides/creating-a-design-system-for-ai/README.md"><img src="../images/card-design-system-en.png" alt="Guide, Click stage: creating a design system your AI can follow" width="100%"></a>
+
+[The template to fill in](guides/creating-a-design-system-for-ai/design-system-template.md) · [The prompts](guides/creating-a-design-system-for-ai/prompts.md) · [The checklist](guides/creating-a-design-system-for-ai/checklist.md)
 
 ## By Build Log
 
@@ -10,7 +16,7 @@
 
 [The research](build-logs/preparing-a-website-for-google-and-ai/research.md) · [The checklist](build-logs/preparing-a-website-for-google-and-ai/plan.md) · [The prompts](build-logs/preparing-a-website-for-google-and-ai/prompts.md) · [The code examples](build-logs/preparing-a-website-for-google-and-ai/examples.md)
 
-More folders will be added with the next Build Logs.
+More folders will be added as I publish more.
 
 ## Get a file
 

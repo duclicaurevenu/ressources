@@ -2,7 +2,13 @@
 
 [English](en/README.md)
 
-**Le marketing ne s'arrête pas au clic.** Ici, je partage les fichiers derrière mes Build Logs : recherches, plans, prompts et exemples de code, à copier et à adapter. Chaque dossier va avec un article de [duclicaurevenu.com](https://duclicaurevenu.com).
+**Le marketing ne s'arrête pas au clic.** Ici, je partage les fichiers derrière mes guides et mes Build Logs : recherches, plans, prompts et exemples de code, à copier et à adapter. Chaque dossier va avec un article de [duclicaurevenu.com](https://duclicaurevenu.com).
+
+## Par guide
+
+<a href="guides/creer-un-design-system-pour-ia/README.md"><img src="images/carte-design-system.png" alt="Guide, étape Clic : créer un design system que ton IA peut suivre" width="100%"></a>
+
+[Le modèle à remplir](guides/creer-un-design-system-pour-ia/modele-design-system.md) · [Les prompts](guides/creer-un-design-system-pour-ia/prompts.md) · [La liste de vérification](guides/creer-un-design-system-pour-ia/verification.md)
 
 ## Par Build Log
 
@@ -10,7 +16,7 @@
 
 [La recherche](build-logs/preparer-son-site-pour-google-et-les-ia/recherche.md) · [Le plan à cocher](build-logs/preparer-son-site-pour-google-et-les-ia/plan.md) · [Les prompts](build-logs/preparer-son-site-pour-google-et-les-ia/prompts.md) · [Les exemples de code](build-logs/preparer-son-site-pour-google-et-les-ia/exemples.md)
 
-D'autres dossiers s'ajouteront avec les prochains Build Logs.
+D'autres dossiers s'ajouteront avec les prochains contenus.
 
 ## Prendre un fichier
 
