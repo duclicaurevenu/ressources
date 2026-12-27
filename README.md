@@ -1,0 +1,19 @@
+<a href="https://duclicaurevenu.com"><img src="images/accueil.png" alt="Du clic au revenu : ressources" width="100%"></a>
+
+**Le marketing ne s'arrête pas au clic.** Ici, je partage les fichiers derrière mes Build Logs : recherches, plans, prompts et exemples de code, à copier et à adapter. Chaque dossier va avec un article de [duclicaurevenu.com](https://duclicaurevenu.com).
+
+## Par Build Log
+
+<a href="build-logs/preparer-son-site-pour-google-et-les-ia/README.md"><img src="images/carte-seo-aeo.png" alt="Build Log, étape Lead : préparer son site pour Google et les IA" width="100%"></a>
+
+[La recherche](build-logs/preparer-son-site-pour-google-et-les-ia/recherche.md) · [Le plan à cocher](build-logs/preparer-son-site-pour-google-et-les-ia/plan.md) · [Les prompts](build-logs/preparer-son-site-pour-google-et-les-ia/prompts.md) · [Les exemples de code](build-logs/preparer-son-site-pour-google-et-les-ia/exemples.md)
+
+D'autres dossiers s'ajouteront avec les prochains Build Logs.
+
+## Prendre un fichier
+
+Ouvre-le, puis clique sur « Download raw file », en haut à droite du texte. Tu peux aussi le donner directement à ton IA.
+
+---
+
+Par Joey Lalonde · [duclicaurevenu.com](https://duclicaurevenu.com)
