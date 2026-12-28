@@ -1,0 +1,33 @@
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  // 1. Everything is denied to start
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  // 2. HubSpot gives us the visitor's choice
+  window._hsp = window._hsp || [];
+  _hsp.push(['addPrivacyConsentListener', function (consent) {
+    var choice = consent.categories || {};
+    var stats = choice.analytics ? 'granted' : 'denied';
+    var ads = choice.advertisement ? 'granted' : 'denied';
+
+    gtag('consent', 'update', {
+      analytics_storage: stats,
+      ad_storage: ads,
+      ad_user_data: ads,
+      ad_personalization: ads
+    });
+
+    // 3. We tell Tag Manager the choice is in
+    dataLayer.push({event: 'consent_choice'});
+  }]);
+</script>
+
+<!-- Next: your Tag Manager snippet -->
+<!-- Then: the HubSpot tracking code -->

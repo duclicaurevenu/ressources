@@ -10,6 +10,10 @@
 
 [The form code](guides/connecting-google-ads-and-hubspot/hubspot-form-datalayer.html) · [The hidden fields code](guides/connecting-google-ads-and-hubspot/source-in-hidden-fields.html) · [The HubSpot properties](guides/connecting-google-ads-and-hubspot/hubspot-properties.md) · [The checklist](guides/connecting-google-ads-and-hubspot/checklist.md)
 
+<a href="guides/quebec-law-25-consent-banner-datalayer-consent-mode/README.md"><img src="../images/card-loi-25-en.png" alt="Guide, Click stage: setting up consent for Law 25" width="100%"></a>
+
+[The checklist](guides/quebec-law-25-consent-banner-datalayer-consent-mode/checklist.md) · [The dataLayer code](guides/quebec-law-25-consent-banner-datalayer-consent-mode/consent-code.html)
+
 <a href="guides/setting-up-tag-manager-and-analytics-with-claude-code/README.md"><img src="../images/card-suivi-claude-code-en.png" alt="Guide, Click stage: setting up Tag Manager and Analytics with Claude Code" width="100%"></a>
 
 [The tracking plan](guides/setting-up-tag-manager-and-analytics-with-claude-code/tracking-plan.md) · [The prompts](guides/setting-up-tag-manager-and-analytics-with-claude-code/prompts.md) · [The sign-in](guides/setting-up-tag-manager-and-analytics-with-claude-code/connect.py) · [Claude Code's rules](guides/setting-up-tag-manager-and-analytics-with-claude-code/settings.json) · [The checklist](guides/setting-up-tag-manager-and-analytics-with-claude-code/checklist.md)
