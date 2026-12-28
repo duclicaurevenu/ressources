@@ -1,0 +1,24 @@
+<script>
+// Tag Manager : balise « HTML personnalisé », sur toutes les pages qui ont un formulaire HubSpot.
+// Envoie « hubspot_form_submit » au dataLayer quand un formulaire est vraiment envoyé.
+(function () {
+  if (window.__suiviFormulaireHubspot) return; // évite de compter deux fois
+  window.__suiviFormulaireHubspot = true;
+  window.dataLayer = window.dataLayer || [];
+
+  function envoyer(id) {
+    window.dataLayer.push({ event: 'hubspot_form_submit', hsFormId: id || '' });
+  }
+
+  // Nouveaux formulaires
+  window.addEventListener('hs-form-event:on-submission:success', function (e) {
+    envoyer(e.detail && e.detail.formId);
+  });
+
+  // Anciens formulaires (« legacy »)
+  window.addEventListener('message', function (e) {
+    var d = e.data;
+    if (d && d.type === 'hsFormCallback' && d.eventName === 'onFormSubmitted') envoyer(d.id);
+  });
+})();
+</script>

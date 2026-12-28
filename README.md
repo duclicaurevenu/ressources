@@ -6,6 +6,10 @@
 
 ## Par guide
 
+<a href="guides/relier-google-ads-et-hubspot/README.md"><img src="images/carte-google-ads-hubspot.png" alt="Guide, étape Lead : relier Google Ads et HubSpot" width="100%"></a>
+
+[Le code du formulaire](guides/relier-google-ads-et-hubspot/formulaire-hubspot-datalayer.html) · [Le code des champs cachés](guides/relier-google-ads-et-hubspot/source-dans-les-champs-caches.html) · [Les propriétés HubSpot](guides/relier-google-ads-et-hubspot/proprietes-hubspot.md) · [La liste de vérification](guides/relier-google-ads-et-hubspot/verification.md)
+
 <a href="guides/configurer-tag-manager-et-analytics-avec-claude-code/README.md"><img src="images/carte-suivi-claude-code.png" alt="Guide, étape Clic : configurer Tag Manager et Analytics avec Claude Code" width="100%"></a>
 
 [Le plan de suivi](guides/configurer-tag-manager-et-analytics-avec-claude-code/plan-de-suivi.md) · [Les prompts](guides/configurer-tag-manager-et-analytics-avec-claude-code/prompts.md) · [La connexion](guides/configurer-tag-manager-et-analytics-avec-claude-code/connexion.py) · [Les règles de Claude Code](guides/configurer-tag-manager-et-analytics-avec-claude-code/settings.json) · [La liste de vérification](guides/configurer-tag-manager-et-analytics-avec-claude-code/verification.md)

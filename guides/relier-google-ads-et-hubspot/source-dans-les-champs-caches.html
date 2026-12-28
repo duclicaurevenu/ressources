@@ -1,0 +1,45 @@
+<script>
+// Tag Manager : balise « HTML personnalisé », sur toutes les pages, APRÈS le consentement du visiteur.
+// Garde la dernière campagne dans un cookie de ton domaine, puis remplit les champs cachés
+// des nouveaux formulaires HubSpot. La première campagne se fige dans HubSpot, avec un workflow :
+// Safari peut effacer ce cookie après 7 jours sans visite, ou même 24 heures.
+(function () {
+  if (window.__suiviSource) return;
+  window.__suiviSource = true;
+  var CLES = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid', 'fbclid'];
+  var JOURS = 90;
+
+  function lire(nom) {
+    var m = document.cookie.match(new RegExp('(?:^|; )' + nom + '=([^;]*)'));
+    try { return m ? JSON.parse(decodeURIComponent(m[1])) : null; } catch (e) { return null; }
+  }
+  function ecrire(nom, valeur) {
+    document.cookie = nom + '=' + encodeURIComponent(JSON.stringify(valeur)) +
+      '; path=/; max-age=' + JOURS * 86400 + '; SameSite=Lax; Secure';
+  }
+
+  var params = new URLSearchParams(window.location.search), vus = {}, trouve = false;
+  CLES.forEach(function (c) {
+    var v = params.get(c);
+    if (v) { vus[c] = v.slice(0, 200); trouve = true; }
+  });
+  if (trouve) {
+    ecrire('source_dernier', vus);
+  }
+
+  function remplir(form) {
+    var s = lire('source_dernier');
+    if (!s) return;
+    CLES.forEach(function (c) {
+      // 0-1 = objet Contact. Une valeur vide évite de mélanger deux campagnes dans le même envoi.
+      try { form.setFieldValue('0-1/dernier_' + c, s[c] || ''); } catch (e) {}
+    });
+  }
+
+  window.addEventListener('hs-form-event:on-ready', function (e) {
+    remplir(window.HubSpotFormsV4.getFormFromEvent(e));
+  });
+  // Si le formulaire était déjà affiché avant cette balise
+  if (window.HubSpotFormsV4) window.HubSpotFormsV4.getForms().forEach(remplir);
+})();
+</script>

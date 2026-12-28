@@ -1,0 +1,24 @@
+<script>
+// Tag Manager: "Custom HTML" tag, on every page that has a HubSpot form.
+// Pushes "hubspot_form_submit" to the dataLayer when a form is actually submitted.
+(function () {
+  if (window.__hubspotFormTracking) return; // avoids counting twice
+  window.__hubspotFormTracking = true;
+  window.dataLayer = window.dataLayer || [];
+
+  function send(id) {
+    window.dataLayer.push({ event: 'hubspot_form_submit', hsFormId: id || '' });
+  }
+
+  // New forms
+  window.addEventListener('hs-form-event:on-submission:success', function (e) {
+    send(e.detail && e.detail.formId);
+  });
+
+  // Legacy forms
+  window.addEventListener('message', function (e) {
+    var d = e.data;
+    if (d && d.type === 'hsFormCallback' && d.eventName === 'onFormSubmitted') send(d.id);
+  });
+})();
+</script>

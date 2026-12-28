@@ -1,0 +1,45 @@
+<script>
+// Tag Manager: "Custom HTML" tag, on every page, AFTER the visitor has given consent.
+// Keeps the last campaign in a cookie on your domain, then fills in the hidden fields
+// of new HubSpot forms. The first campaign gets locked in HubSpot, with a workflow:
+// Safari can delete this cookie after 7 days without a visit, or even 24 hours.
+(function () {
+  if (window.__sourceTracking) return;
+  window.__sourceTracking = true;
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid', 'fbclid'];
+  var DAYS = 90;
+
+  function read(name) {
+    var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+    try { return m ? JSON.parse(decodeURIComponent(m[1])) : null; } catch (e) { return null; }
+  }
+  function write(name, value) {
+    document.cookie = name + '=' + encodeURIComponent(JSON.stringify(value)) +
+      '; path=/; max-age=' + DAYS * 86400 + '; SameSite=Lax; Secure';
+  }
+
+  var params = new URLSearchParams(window.location.search), seen = {}, found = false;
+  KEYS.forEach(function (c) {
+    var v = params.get(c);
+    if (v) { seen[c] = v.slice(0, 200); found = true; }
+  });
+  if (found) {
+    write('source_last', seen);
+  }
+
+  function fill(form) {
+    var s = read('source_last');
+    if (!s) return;
+    KEYS.forEach(function (c) {
+      // 0-1 = Contact object. An empty value avoids mixing two campaigns in the same submission.
+      try { form.setFieldValue('0-1/last_' + c, s[c] || ''); } catch (e) {}
+    });
+  }
+
+  window.addEventListener('hs-form-event:on-ready', function (e) {
+    fill(window.HubSpotFormsV4.getFormFromEvent(e));
+  });
+  // If the form was already displayed before this tag
+  if (window.HubSpotFormsV4) window.HubSpotFormsV4.getForms().forEach(fill);
+})();
+</script>

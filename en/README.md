@@ -6,6 +6,10 @@
 
 ## By guide
 
+<a href="guides/connecting-google-ads-and-hubspot/README.md"><img src="../images/card-google-ads-hubspot-en.png" alt="Guide, Lead stage: connecting Google Ads and HubSpot" width="100%"></a>
+
+[The form code](guides/connecting-google-ads-and-hubspot/hubspot-form-datalayer.html) · [The hidden fields code](guides/connecting-google-ads-and-hubspot/source-in-hidden-fields.html) · [The HubSpot properties](guides/connecting-google-ads-and-hubspot/hubspot-properties.md) · [The checklist](guides/connecting-google-ads-and-hubspot/checklist.md)
+
 <a href="guides/setting-up-tag-manager-and-analytics-with-claude-code/README.md"><img src="../images/card-suivi-claude-code-en.png" alt="Guide, Click stage: setting up Tag Manager and Analytics with Claude Code" width="100%"></a>
 
 [The tracking plan](guides/setting-up-tag-manager-and-analytics-with-claude-code/tracking-plan.md) · [The prompts](guides/setting-up-tag-manager-and-analytics-with-claude-code/prompts.md) · [The sign-in](guides/setting-up-tag-manager-and-analytics-with-claude-code/connect.py) · [Claude Code's rules](guides/setting-up-tag-manager-and-analytics-with-claude-code/settings.json) · [The checklist](guides/setting-up-tag-manager-and-analytics-with-claude-code/checklist.md)
