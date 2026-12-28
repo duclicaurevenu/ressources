@@ -6,6 +6,10 @@
 
 ## Par guide
 
+<a href="guides/configurer-son-crm-du-lead-au-deal/README.md"><img src="images/carte-crm.png" alt="Guide, étape Deal : configurer ton CRM du lead au deal" width="100%"></a>
+
+[Le modèle de pipeline](guides/configurer-son-crm-du-lead-au-deal/modele-pipeline.md) · [Le tableau pour Excel ou Google Sheets](guides/configurer-son-crm-du-lead-au-deal/etapes.csv) · [La liste de vérification](guides/configurer-son-crm-du-lead-au-deal/verification.md)
+
 <a href="guides/relier-google-ads-et-hubspot/README.md"><img src="images/carte-google-ads-hubspot.png" alt="Guide, étape Lead : relier Google Ads et HubSpot" width="100%"></a>
 
 [Le code du formulaire](guides/relier-google-ads-et-hubspot/formulaire-hubspot-datalayer.html) · [Le code des champs cachés](guides/relier-google-ads-et-hubspot/source-dans-les-champs-caches.html) · [Les propriétés HubSpot](guides/relier-google-ads-et-hubspot/proprietes-hubspot.md) · [La liste de vérification](guides/relier-google-ads-et-hubspot/verification.md)
