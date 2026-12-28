@@ -6,6 +6,10 @@
 
 ## Par guide
 
+<a href="guides/configurer-tag-manager-et-analytics-avec-claude-code/README.md"><img src="images/carte-suivi-claude-code.png" alt="Guide, étape Clic : configurer Tag Manager et Analytics avec Claude Code" width="100%"></a>
+
+[Le plan de suivi](guides/configurer-tag-manager-et-analytics-avec-claude-code/plan-de-suivi.md) · [Les prompts](guides/configurer-tag-manager-et-analytics-avec-claude-code/prompts.md) · [La connexion](guides/configurer-tag-manager-et-analytics-avec-claude-code/connexion.py) · [Les règles de Claude Code](guides/configurer-tag-manager-et-analytics-avec-claude-code/settings.json) · [La liste de vérification](guides/configurer-tag-manager-et-analytics-avec-claude-code/verification.md)
+
 <a href="guides/creer-un-design-system-pour-ia/README.md"><img src="images/carte-design-system.png" alt="Guide, étape Clic : créer un design system que ton IA peut suivre" width="100%"></a>
 
 [Le modèle à remplir](guides/creer-un-design-system-pour-ia/modele-design-system.md) · [Les prompts](guides/creer-un-design-system-pour-ia/prompts.md) · [La liste de vérification](guides/creer-un-design-system-pour-ia/verification.md)

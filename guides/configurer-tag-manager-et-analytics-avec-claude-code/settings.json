@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.config/suivi-google/**)",
+      "Read(~/.config/gcloud/**)"
+    ],
+    "ask": [
+      "mcp__analytics-mcp__create_key_event",
+      "mcp__analytics-mcp__create_custom_dimension"
+    ]
+  }
+}

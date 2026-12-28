@@ -6,6 +6,10 @@
 
 ## By guide
 
+<a href="guides/setting-up-tag-manager-and-analytics-with-claude-code/README.md"><img src="../images/card-suivi-claude-code-en.png" alt="Guide, Click stage: setting up Tag Manager and Analytics with Claude Code" width="100%"></a>
+
+[The tracking plan](guides/setting-up-tag-manager-and-analytics-with-claude-code/tracking-plan.md) · [The prompts](guides/setting-up-tag-manager-and-analytics-with-claude-code/prompts.md) · [The sign-in](guides/setting-up-tag-manager-and-analytics-with-claude-code/connect.py) · [Claude Code's rules](guides/setting-up-tag-manager-and-analytics-with-claude-code/settings.json) · [The checklist](guides/setting-up-tag-manager-and-analytics-with-claude-code/checklist.md)
+
 <a href="guides/creating-a-design-system-for-ai/README.md"><img src="../images/card-design-system-en.png" alt="Guide, Click stage: creating a design system your AI can follow" width="100%"></a>
 
 [The template to fill in](guides/creating-a-design-system-for-ai/design-system-template.md) · [The prompts](guides/creating-a-design-system-for-ai/prompts.md) · [The checklist](guides/creating-a-design-system-for-ai/checklist.md)
